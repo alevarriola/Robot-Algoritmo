@@ -1,0 +1,1661 @@
+{
+  "items": [
+    {
+      "id": "1761065481555-2001",
+      "team": "Mesa 19",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        }
+      ],
+      "ts": 1761065481.555601
+    },
+    {
+      "id": "1761065502811-4340",
+      "team": "Mesa9",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        }
+      ],
+      "ts": 1761065502.8111773
+    },
+    {
+      "id": "1761065503624-7969",
+      "team": "Mesa13",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        }
+      ],
+      "ts": 1761065503.624837
+    },
+    {
+      "id": "1761065521914-2925",
+      "team": "Mesa 16",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        }
+      ],
+      "ts": 1761065521.914326
+    },
+    {
+      "id": "1761065541205-4682",
+      "team": "El pelon de brazzers",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "BACK",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 180
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        }
+      ],
+      "ts": 1761065541.2054064
+    },
+    {
+      "id": "1761065544764-7822",
+      "team": "mesa 15",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        }
+      ],
+      "ts": 1761065544.764616
+    },
+    {
+      "id": "1761065548013-5278",
+      "team": "Mesa 10",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        }
+      ],
+      "ts": 1761065548.014002
+    },
+    {
+      "id": "1761065551709-9080",
+      "team": "A todo pingugass",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        }
+      ],
+      "ts": 1761065551.7096503
+    },
+    {
+      "id": "1761065567330-9026",
+      "team": "Mesa 12",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        }
+      ],
+      "ts": 1761065567.3308966
+    },
+    {
+      "id": "1761065581222-4240",
+      "team": "Mesa 5",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        }
+      ],
+      "ts": 1761065581.2224464
+    },
+    {
+      "id": "1761065582310-8432",
+      "team": "Mesa 11",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        }
+      ],
+      "ts": 1761065582.3108187
+    },
+    {
+      "id": "1761065589236-5354",
+      "team": "Mesa 2",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        }
+      ],
+      "ts": 1761065589.2363386
+    },
+    {
+      "id": "1761065590108-1825",
+      "team": "Mesa 7",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        }
+      ],
+      "ts": 1761065590.1087117
+    },
+    {
+      "id": "1761065616077-9665",
+      "team": "Mesa 19",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        }
+      ],
+      "ts": 1761065616.078011
+    },
+    {
+      "id": "1761065620750-5936",
+      "team": "mesa 17",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        }
+      ],
+      "ts": 1761065620.7508981
+    },
+    {
+      "id": "1761065622596-4311",
+      "team": "Mesa 3",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        }
+      ],
+      "ts": 1761065622.5970647
+    },
+    {
+      "id": "1761065635560-6224",
+      "team": "Mesa 6",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        }
+      ],
+      "ts": 1761065635.5605145
+    },
+    {
+      "id": "1761065645673-5618",
+      "team": "Mesa 4",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        }
+      ],
+      "ts": 1761065645.6738498
+    },
+    {
+      "id": "1761065648377-2605",
+      "team": "mesa 14",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        }
+      ],
+      "ts": 1761065648.3778887
+    },
+    {
+      "id": "1761065677912-5158",
+      "team": "Mesa 8",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        }
+      ],
+      "ts": 1761065677.9126105
+    },
+    {
+      "id": "1761065740171-5501",
+      "team": "Mesa 18",
+      "steps": [
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 4,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 3,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "LEFT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 2,
+          "deg": null
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        },
+        {
+          "op": "RIGHT",
+          "n": null,
+          "deg": 90
+        },
+        {
+          "op": "FORWARD",
+          "n": 1,
+          "deg": null
+        }
+      ],
+      "ts": 1761065740.171437
+    }
+  ]
+}

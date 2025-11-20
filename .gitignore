@@ -1,0 +1,52 @@
+# ===========================
+# PYTHON
+# ===========================
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Bases de datos generadas
+app/app_data/*.json
+
+# ===========================
+# REACT + VITE (carpeta web/)
+# ===========================
+web/node_modules/
+web/dist/
+web/dist-ssr/
+web/*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ===========================
+# SISTEMA OPERATIVO
+# ===========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===========================
+# EDITORES
+# ===========================
+.vscode/
+!.vscode/extensions.json
+.idea/
+
+# ===========================
+# OTROS
+# ===========================
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
