@@ -9,7 +9,7 @@ __pycache__/
 *.pyd
 
 # Bases de datos generadas
-app/app_data/*.json
+app_data/submissions.json
 
 # ===========================
 # REACT + VITE (carpeta web/)
